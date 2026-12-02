@@ -3,7 +3,7 @@ import ChatRoom from "./components/ChatRoom";
 import "./App.css";
 import { io } from "socket.io-client";
 
-const SOCKET_URL = "chattingappserver-production-f760db1d.up.railway.app";
+const SOCKET_URL = "https://chattingappserver-production-f760db1d.up.railway.app/";
 
 let socket;
 
